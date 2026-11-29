@@ -106,7 +106,7 @@ h1 {
 
 .flip-card .card-back h2 {
     color: white;
-    font-size: 2rem;
+    font-size: 1rem;
 }
 
 .flip-card.flipped .card-front {
