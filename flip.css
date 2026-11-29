@@ -5,7 +5,7 @@
 }
 
 body {
-    background: #f7f2ed;
+    background: #1B2A41;
     font-family: 'Segoe UI', Tahoma, sans-serif;
     min-height: 100vh;
     overflow: hidden;
@@ -25,12 +25,12 @@ body {
 h1 {
     font-size: 3rem;
     font-weight: 300;
-    color: #1a1a1a;
+    color: #F5F0E6;
     margin-bottom: 10px;
 }
 
 .sub {
-    color: #555;
+    color: #F5F0E6;
     font-size: 1.1rem;
     margin-bottom: 40px;
 }
@@ -79,7 +79,7 @@ h1 {
 
 .flip-card .card-front {
     background: white;
-    border: 2px solid #d85a30;
+    border: 2px solid #3a7ca5;
     transform: rotateY(0deg);
     overflow: hidden;
     position: relative;
@@ -100,7 +100,7 @@ h1 {
 }
 
 .flip-card .card-back {
-    background: #d85a30;
+    background: #3a7ca5;
     transform: rotateY(180deg);
 }
 
@@ -119,18 +119,18 @@ h1 {
 
 .back-btn {
     display: inline-block;
-    color: #1a1a1a;
+    color: #F5F0E6;
     text-decoration: none;
     font-size: 0.95rem;
     margin-bottom: 1.2rem;
     padding: 8px 20px;
-    background: rgba(0, 0, 0, 0.04);
+    background:  #3a7ca5;
     border-radius: 30px;
     transition: all 0.2s ease;
 }
 
 .back-btn:hover {
-    background: rgba(0, 0, 0, 0.08);
+    background: #2e6285;
 }
 
 /*  جعبه متن */ 
@@ -160,7 +160,7 @@ h1 {
 
 .sentence-box button {
     padding: 6px 16px;
-    background: #d85a30;
+    background: #3A7CA5;
     color: white;
     border: none;
     border-radius: 30px;
@@ -170,7 +170,7 @@ h1 {
 }
 
 .sentence-box button:hover {
-    background: #c04a20;
+    background: #2e6285;
 }
 
 #saved1, #saved2, #saved3, #saved4 {
