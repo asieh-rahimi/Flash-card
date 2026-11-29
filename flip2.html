@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+        cooking
+    </title>
+    <link rel="stylesheet" href="flip.css" />
+</head>
+<body>
+    <div class="container">
+        <a href="flip.html" class="back-btn">← Back to topics</a>
+        <h1>Cooking</h1>
+        <p class="sub">Click on each card to flip it</p>
+
+        <div class="grid">
+            <!-- کارت ۱ -->
+             <div class="card-wrapper">
+            <div class="flip-card" id="card1">
+                <div class="card-front">
+                    <img src="photo/slice2.jpg" alt="">
+                </div>
+                <div class="card-back">
+                    <h2>Slicing vegetables</h2>
+                </div>
+            </div>
+
+            <!-- جعبه جمله -->
+                <div class="sentence-box">
+                    <textarea id="sentence1" placeholder="Write a sentence..."></textarea>
+                    <button onclick="saveSentence(1)">💾 Save</button>
+                    <p id="saved1"></p>
+                </div>
+            </div>
+
+            <!-- کارت ۲ -->
+             <div class="card-wrapper">
+            <div class="flip-card" id="card2">
+                <div class="card-front">
+                    <img src="photo/baking.jpg" alt="">            
+                </div>
+                <div class="card-back">
+                    <h2>Baking bread</h2>
+                    
+
+                </div>
+            </div>
+
+            <div class="sentence-box">
+                    <textarea id="sentence2" placeholder="Write a sentence..."></textarea>
+                    <button onclick="saveSentence(2)">💾 Save</button>
+                    <p id="saved2"></p>
+                </div>
+            </div>
+
+            <!-- کارت ۳ -->
+             <div class="card-wrapper">
+            <div class="flip-card" id="card3">
+                <div class="card-front">
+                    <img src="photo/makingP.jpg" alt="">
+                </div>
+                <div class="card-back">
+                    <h2>Pan-frying</h2>
+                </div>
+            </div>
+
+            <div class="sentence-box">
+                    <textarea id="sentence3" placeholder="Write a sentence..."></textarea>
+                    <button onclick="saveSentence(3)">💾 Save</button>
+                    <p id="saved3"></p>
+                </div>
+            </div>
+
+            <!-- کارت ۴ -->
+             <div class="card-wrapper">
+            <div class="flip-card" id="card4">
+                <div class="card-front">
+                    <img src="photo/fray.jpg" alt="">
+                </div>
+                <div class="card-back">
+                    <h2>Fring fish</h2>
+                    
+                </div>
+            </div>
+
+            <div class="sentence-box">
+                    <textarea id="sentence4" placeholder="Write a sentence..."></textarea>
+                    <button onclick="saveSentence(4)">💾 Save</button>
+                    <p id="saved4"></p>
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </div>
+
+    <script src="flip.js"></script>
+</body>
+</html>
