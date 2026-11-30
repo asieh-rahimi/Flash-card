@@ -115,6 +115,13 @@ body {
     font-size: 0.8rem;
     font-weight: 600;
 }
+
+
+.para{
+    font-size: 13px;
+    text-align:justify;
+    color: rgb(126, 104, 104);
+}
 /* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .header h1 {
